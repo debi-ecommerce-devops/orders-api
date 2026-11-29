@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "http": {
+      "commandName": "Project",
+      "launchBrowser": false,
+      "launchUrl": "swagger",
+      "applicationUrl": "http://localhost:7000",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DB_HOST": "localhost",
+        "DB_PORT": "27017",
+        "DB_NAME": "eCommerceOrders",
+        "USERS_MICROSERVICE_NAME": "localhost",
+        "USERS_MICROSERVICE_PORT": "8000",
+        "PRODUCTS_MICROSERVICE_NAME": "localhost",
+        "PRODUCTS_MICROSERVICE_PORT": "9000",
+        "REDIS_HOST": "localhost",
+        "REDIS_PORT": "6379",
+        "RABBITMQ_HOST": "localhost",
+        "RABBITMQ_PORT": "5672",
+        "RABBITMQ_USERNAME": "guest",
+        "RABBITMQ_PASSWORD": "guest",
+        "RABBITMQ_PRODUCT_EXCHANGE": "product.exchange",
+        "RABBITMQ_PRODUCT_UPDATE_NAME_ROUTING_KEY": "product.update.name",
+        "RABBITMQ_PRODUCT_UPDATE_QUEUE": "product.update.queue",
+        "RABBITMQ_PRODUCT_DELETE_ROUTING_KEY": "product.delete",
+        "RABBITMQ_PRODUCT_DELETE_QUEUE": "product.delete.queue"
+      },
+      "dotnetRunMessages": true
+    },
+    "https": {
+      "commandName": "Project",
+      "launchBrowser": false,
+      "launchUrl": "swagger",
+      "applicationUrl": "https://localhost:7001;http://localhost:7000",
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "DB_HOST": "localhost",
+        "DB_PORT": "27017",
+        "DB_NAME": "eCommerceOrders",
+        "USERS_MICROSERVICE_NAME": "localhost",
+        "USERS_MICROSERVICE_PORT": "8000",
+        "PRODUCTS_MICROSERVICE_NAME": "localhost",
+        "PRODUCTS_MICROSERVICE_PORT": "9000",
+        "REDIS_HOST": "localhost",
+        "REDIS_PORT": "6379",
+        "RABBITMQ_HOST": "localhost",
+        "RABBITMQ_PORT": "5672",
+        "RABBITMQ_USERNAME": "guest",
+        "RABBITMQ_PASSWORD": "guest",
+        "RABBITMQ_PRODUCT_EXCHANGE": "product.exchange",
+        "RABBITMQ_PRODUCT_UPDATE_NAME_ROUTING_KEY": "product.update.name",
+        "RABBITMQ_PRODUCT_UPDATE_QUEUE": "product.update.queue",
+        "RABBITMQ_PRODUCT_DELETE_ROUTING_KEY": "product.delete",
+        "RABBITMQ_PRODUCT_DELETE_QUEUE": "product.delete.queue"
+      },
+      "dotnetRunMessages": true
+    }
+  }
+}
